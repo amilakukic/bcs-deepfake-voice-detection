@@ -1,1 +1,45 @@
-# bcs-deepfake-voice-detection
+# Deepfake Voice Detection for Bosnian, Croatian and Serbian
+
+Course project for **Methods and Applications of Artificial Intelligence**,
+Faculty of Electrical Engineering, University of Sarajevo.
+
+**Team:** Amila Kukić, Una Hodžić, Mika Bjelobrk, Dževad Madžak
+
+## About
+
+Most existing deepfake speech detectors and datasets are in English.
+This project studies how well such detectors work on Bosnian, Croatian and Serbian (BCS),
+and how they can be improved with a small amount of BCS data.
+
+We:
+- build a BCS dataset of real and AI-generated (fake) speech,
+- compare three models: a CNN baseline, AASIST and XLS-R,
+- evaluate generalization to an unseen language and unseen speech generators,
+- test robustness to noise, compression (MP3, Opus) and a telephone channel.
+
+## Dataset
+
+**Real speech**
+- [ParlaSpeech-HR](https://huggingface.co/datasets/classla/ParlaSpeech-HR) and
+  [ParlaSpeech-RS](https://huggingface.co/datasets/classla/ParlaSpeech-RS) – parliamentary speech (CC BY-SA 4.0)
+- [FLEURS](https://huggingface.co/datasets/google/fleurs) – read speech in bs, hr and sr (CC BY 4.0)
+
+**Fake speech** – the same texts synthesized with three TTS systems:
+[Edge TTS](https://github.com/rany2/edge-tts), [gTTS](https://github.com/pndurette/gTTS) and
+[Piper](https://github.com/rhasspy/piper).
+
+**English data** – a subset of [ASVspoof 2019 LA](https://zenodo.org/records/6906306).
+
+The audio data itself is not included in this repository.
+
+## Structure
+
+| File | Description |
+|---|---|
+| `01_data_bcs` | builds the BCS dataset (real + fake speech, preprocessing) |
+
+More files will be added as the project progresses.
+
+## How to run
+
+The code is written for **Google Colab**. Data and results are stored on Google Drive.
