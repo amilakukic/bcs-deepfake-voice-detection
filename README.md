@@ -38,6 +38,7 @@ The audio data itself is not included in this repository.
 |---|---|
 | `01_data_bcs` | builds the BCS dataset (real + fake speech, preprocessing) |
 | `02_asvspoof` | prepares the English dataset (subset of ASVspoof 2019 LA) |
+| `03_podjela_dataseta` | splits the data into train, validation and test sets (speaker-disjoint, no leakage) and defines the experiments |
 
 More files will be added as the project progresses.
 
