@@ -40,6 +40,7 @@ The audio data itself is not included in this repository.
 | `02_asvspoof` | prepares the English dataset (subset of ASVspoof 2019 LA) |
 | `03_podjela_dataseta` | splits the data into train, validation and test sets (speaker-disjoint, no leakage) and defines the experiments |
 | `04_baseline` | baseline model: a small CNN on log-mel spectrograms, trained and evaluated on all experiments (EER, AUC) |
+| `05_aasist` | AASIST: pretrained model evaluated without training on English data, and fine-tuned on BCS experiments |
 
 More files will be added as the project progresses.
 
