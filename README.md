@@ -41,6 +41,7 @@ The audio data itself is not included in this repository.
 | `03_podjela_dataseta` | splits the data into train, validation and test sets (speaker-disjoint, no leakage) and defines the experiments |
 | `04_baseline` | baseline model: a small CNN on log-mel spectrograms, trained and evaluated on all experiments (EER, AUC) |
 | `05_aasist` | AASIST: pretrained model evaluated without training on English data, and fine-tuned on BCS experiments |
+| `06_xlsr` | XLS-R (`wav2vec2-xls-r-300m`) as a frozen feature extractor: a small classifier on a learned combination of its 25 layers, trained and evaluated on all experiments (EER, AUC), with a comparison of all three models and a plot of the layer weights |
 
 More files will be added as the project progresses.
 
