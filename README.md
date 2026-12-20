@@ -42,6 +42,7 @@ The audio data itself is not included in this repository.
 | `04_baseline` | baseline model: a small CNN on log-mel spectrograms, trained and evaluated on all experiments (EER, AUC) |
 | `05_aasist` | AASIST: pretrained model evaluated without training on English data, and fine-tuned on BCS experiments |
 | `06_xlsr` | XLS-R (`wav2vec2-xls-r-300m`) as a frozen feature extractor: a small classifier on a learned combination of its 25 layers, trained and evaluated on all experiments (EER, AUC), with a comparison of all three models and a plot of the layer weights |
+| `07_robusnost` | robustness to degraded audio: the trained CNN, AASIST and XLS-R models (no retraining) are evaluated on BCS test recordings degraded with white noise (SNR 20, 10 and 5 dB), MP3 (64 and 32 kbit/s), Opus (16 kbit/s) and a telephone channel (300–3400 Hz, 8 kHz, G.711 μ-law); EER and AUC per condition, experiment and generator, with a check whether the models use MP3 artifacts as a shortcut |
 
 More files will be added as the project progresses.
 
