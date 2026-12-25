@@ -140,8 +140,7 @@ they were produced, not in content.
 | BCS | 3,060 / 7,869 | 480 / 1,080 | 960 / 2,211 |
 | English | 2,316 / 2,418 | 264 / 162 | 2,000 / 1,989 |
 
-The audio data is not included in this repository; the notebooks download and build it.
-
+The full audio data is not included in this repository; the notebooks download and build it. A few short example clips are embedded in notebooks 01, 07 and 08.
 ---
 
 ## Models
@@ -207,10 +206,7 @@ All notebooks are in [`implementacija/`](implementacija) and are meant to be run
 
 ## Ethics
 
-All real-speech corpora are publicly available under open licenses (CC BY-SA 4.0 and CC BY 4.0) and
-are used in accordance with them. Fake speech was generated only with stock synthetic voices, without
-cloning the voice of any real person, and repeats the text of publicly available recordings.
-The goal of the project is detecting fake speech, not producing it.
+All corpora are publicly available under open licenses (ParlaSpeech: CC BY-SA 4.0, FLEURS: CC BY 4.0, ASVspoof 2019: Open Data Commons Attribution) and are used in accordance with them. The BCS fake speech was generated only with stock synthetic voices, without cloning the voice of any real person, and repeats the text of publicly available recordings. The goal of the project is detecting fake speech, not producing it.
 
 ## References
 
