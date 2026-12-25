@@ -5,7 +5,7 @@ Faculty of Electrical Engineering, University of Sarajevo, 2026
 
 **Team:** Amila Kukić, Una Hodžić, Mika Bjelobrk, Dževad Madžak
 
-> Projekat iz predmeta Metode i primjena vještačke inteligencije. Notebookovi i dokumentacija projekta su na bosanskom jeziku.
+> Projekat iz predmeta Metode i primjena vještačke inteligencije. Kod i dokumentacija projekta su na bosanskom jeziku.
 
 ---
 
